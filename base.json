@@ -764,5 +764,32 @@
         "ammId": "base-aero"
       }
     ]
+  },
+  {
+    "id": "quickswap-quick-weth",
+    "name": "QUICK",
+    "type": "standard",
+    "token": "QUICK",
+    "tokenAddress": "0x7094c27f342DBAdfbbeD005b219431595E33b305",
+    "tokenDecimals": 18,
+    "tokenProviderId": "quickswap",
+    "earnContractAddress": "0x1974D4536f270c43B5A9603E273D22B206280fE0",
+    "earnedToken": "bimstQUICKQuick",
+    "earnedTokenAddress": "0x1974D4536f270c43B5A9603E273D22B206280fE0",
+    "oracle": "tokens",
+    "oracleId": "QUICK",
+    "status": "active",
+    "createdAt": 1796120448,
+    "platformId": "quickswap",
+    "assets": ["QUICK"],
+    "risks": ["COMPLEXITY_LOW", "IL_NONE", "MCAP_MICRO", "NEW_STRAT"],
+    "strategyTypeId": "single-lp",
+    "buyTokenUrl": "https://dapp.quickswap.exchange/swap?type=best&from=ETH&to=0x7094c27f342DBAdfbbeD005b219431595E33b305&chainId=8453",
+    "network": "base",
+    "zaps": [
+      {
+        "strategyId": "single"
+      }
+    ]
   }
 ]
