@@ -816,7 +816,12 @@
     "assets": ["USDC", "USDT"],
     "risks": ["COMPLEXITY_MID", "IL_NONE", "MCAP_LARGE", "NEW_STRAT"],
     "strategyTypeId": "merkl-compounds",
-    "network": "base"
+    "network": "base",
+    "zaps": [
+      {
+        "strategyId": "cowcentrated"
+      }
+    ]
   },
   {
     "id": "quickswap-usdc-usdbc",
@@ -842,7 +847,12 @@
     "assets": ["USDC", "USDbC"],
     "risks": ["COMPLEXITY_MID", "IL_NONE", "MCAP_MEDIUM", "NEW_STRAT"],
     "strategyTypeId": "merkl-compounds",
-    "network": "base"
+    "network": "base",
+    "zaps": [
+      {
+        "strategyId": "cowcentrated"
+      }
+    ]
   },
   {
     "id": "quickswap-eurc-usdc",
@@ -868,6 +878,11 @@
     "assets": ["EURC", "USDC"],
     "risks": ["COMPLEXITY_MID", "IL_LOW", "MCAP_MEDIUM", "NEW_STRAT"],
     "strategyTypeId": "merkl-compounds",
-    "network": "base"
+    "network": "base",
+    "zaps": [
+      {
+        "strategyId": "cowcentrated"
+      }
+    ]
   }
 ]
