@@ -791,5 +791,83 @@
         "strategyId": "single"
       }
     ]
+  },
+  {
+    "id": "quickswap-usdc-usdt",
+    "name": "USDC-USDT",
+    "type": "cowcentrated",
+    "token": "USDC-USDT",
+    "tokenAddress": "0xd30B9fA98713425c0302593d7F8F094be31E9710",
+    "tokenDecimals": 18,
+    "tokenProviderId": "quickswap",
+    "depositTokenAddresses": [
+      "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "0xfde4C96c8593536E31F229EA8f37b2ADa2699bb2"
+    ],
+    "feeTier": "Dynamic",
+    "earnContractAddress": "0x018507718DfC25e21CFF368B902f2d0fB67037bd",
+    "earnedToken": "bimQuickUSDC-USDT",
+    "earnedTokenAddress": "0x018507718DfC25e21CFF368B902f2d0fB67037bd",
+    "oracle": "lps",
+    "oracleId": "quickswap-usdc-usdt",
+    "status": "active",
+    "createdAt": 1797954984,
+    "platformId": "quickswap",
+    "assets": ["USDC", "USDT"],
+    "risks": ["COMPLEXITY_MID", "IL_NONE", "MCAP_LARGE", "NEW_STRAT"],
+    "strategyTypeId": "merkl-compounds",
+    "network": "base"
+  },
+  {
+    "id": "quickswap-usdc-usdbc",
+    "name": "USDC-USDbC",
+    "type": "cowcentrated",
+    "token": "USDC-USDbC",
+    "tokenAddress": "0x5D0bC342178C8Fe2c2f9A9fcC9D52555C99936db",
+    "tokenDecimals": 18,
+    "tokenProviderId": "quickswap",
+    "depositTokenAddresses": [
+      "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "0xd9aAEc86B65D86f6A7B5B1b0c42FFA531710b6CA"
+    ],
+    "feeTier": "Dynamic",
+    "earnContractAddress": "0x33424d7DE970e3c7ABAD9C55cc947120697A8212",
+    "earnedToken": "bimQuickUSDC-USDbC",
+    "earnedTokenAddress": "0x33424d7DE970e3c7ABAD9C55cc947120697A8212",
+    "oracle": "lps",
+    "oracleId": "quickswap-usdc-usdbc",
+    "status": "active",
+    "createdAt": 1797955124,
+    "platformId": "quickswap",
+    "assets": ["USDC", "USDbC"],
+    "risks": ["COMPLEXITY_MID", "IL_NONE", "MCAP_MEDIUM", "NEW_STRAT"],
+    "strategyTypeId": "merkl-compounds",
+    "network": "base"
+  },
+  {
+    "id": "quickswap-eurc-usdc",
+    "name": "EURC-USDC",
+    "type": "cowcentrated",
+    "token": "EURC-USDC",
+    "tokenAddress": "0xc07fccE40B3Afd2F795a5Cb451A3F80737539983",
+    "tokenDecimals": 18,
+    "tokenProviderId": "quickswap",
+    "depositTokenAddresses": [
+      "0x60a3E35Cc302bFA44Cb288Bc5a4F316Fdb1adb42",
+      "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+    ],
+    "feeTier": "Dynamic",
+    "earnContractAddress": "0x4B6bE71640AfB5d6FC1Dd4bB18662A852958dCab",
+    "earnedToken": "bimQuickEURC-USDC",
+    "earnedTokenAddress": "0x4B6bE71640AfB5d6FC1Dd4bB18662A852958dCab",
+    "oracle": "lps",
+    "oracleId": "quickswap-eurc-usdc",
+    "status": "active",
+    "createdAt": 1797955167,
+    "platformId": "quickswap",
+    "assets": ["EURC", "USDC"],
+    "risks": ["COMPLEXITY_MID", "IL_LOW", "MCAP_MEDIUM", "NEW_STRAT"],
+    "strategyTypeId": "merkl-compounds",
+    "network": "base"
   }
 ]
